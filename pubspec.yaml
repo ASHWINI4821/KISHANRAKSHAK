@@ -1,0 +1,66 @@
+name: kisaan_rakshak
+description: Kisaan Rakshak AI - Farmer Guardian App for Solution Challenge 2026
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Gemini AI - the brain of the app
+  google_generative_ai: ^0.4.3
+
+  # Camera & image picker - for crop photo diagnosis
+  image_picker: ^1.0.7
+  camera: ^0.10.5+9
+
+  # Speech to text - for Marathi voice input
+  speech_to_text: ^6.6.0
+
+  # Text to speech - for reading responses aloud
+  flutter_tts: ^3.8.5
+
+  # QR & barcode scanner - for pesticide fraud detection
+  mobile_scanner: ^5.1.0
+
+  # Google Maps - for community fraud map
+  google_maps_flutter: ^2.6.0
+
+  # Firebase - backend, auth, database
+  firebase_core: ^2.27.1
+  firebase_auth: ^4.17.9
+  cloud_firestore: ^4.15.9
+
+  # HTTP requests
+  http: ^1.2.0
+
+  # Local storage - save API key securely
+  flutter_secure_storage: ^9.0.0
+
+  # URL launcher - open helpline numbers, websites
+  url_launcher: ^6.2.5
+
+  # Permission handler - camera, microphone permissions
+  permission_handler: ^11.3.0
+
+  # Share Plus - share app with other farmers
+  share_plus: ^7.2.2
+
+  # Lottie animations - for beautiful loading states
+  lottie: ^3.1.0
+
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/icons/
